@@ -1,6 +1,6 @@
 # Hey, I'm Kamil.
 
-I'm a solutions engineer based in Poland. My work is enterprise observability, APM and IT infrastructure: talking to customers, evaluating what fits, designing the integrations and getting systems into production.
+I'm a solutions engineer based in Poland. My work is enterprise observability, APM and IT infrastructure.
 
 Outside work I like to build things and take apart technologies I haven't used yet. It's the quickest way I know to find out how something really behaves.
 
