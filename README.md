@@ -11,7 +11,7 @@ Keeps a Mac awake through long uploads and overnight jobs, then shows on one tim
 
 ## Interests
 
-Observability and OpenTelemetry, cloud-native infrastructure, open source, and building software with AI tools without handing over the judgment.
+Observability, OpenTelemetry, cloud-native infrastructure, open source and volleyball.
 
 ## Elsewhere
 
