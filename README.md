@@ -15,4 +15,4 @@ Observability, OpenTelemetry, cloud-native infrastructure, open source and volle
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/oustakamil/) · [X](https://x.com/uncouus)
+[LinkedIn](https://www.linkedin.com/in/oustakamil/)
