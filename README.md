@@ -1,22 +1,18 @@
-### Hi, I'm Kamil.
+# Hey, I'm Kamil.
 
-I'm a solutions engineer in Poland, with a background in IT infrastructure and enterprise observability. My days go between technical discussions with customers, product evaluations and production deployments.
+I'm a solutions engineer based in Poland. My work is enterprise observability, APM and IT infrastructure: talking to customers, evaluating what fits, designing the integrations and getting systems into production.
 
-In my own time I'm building a small Mac app that applies the same idea at home: measure first, then say what happened.
+Outside work I like to build things and take apart technologies I haven't used yet. It's the quickest way I know to find out how something really behaves.
 
-#### Awake & Online
+## Projects
 
-<a href="https://github.com/koustagh/awake-and-online">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/koustagh/awake-and-online/main/docs/images/hero-dark.png">
-    <img src="https://raw.githubusercontent.com/koustagh/awake-and-online/main/docs/images/hero-light.png" alt="Awake &amp; Online: the menu and the report of a simulated night" width="640">
-  </picture>
-</a>
+**[Awake & Online](https://github.com/koustagh/awake-and-online)** · Swift, macOS<br>
+Keeps a Mac awake through long uploads and overnight jobs, then shows on one timeline what happened while you were away. My first public project. [Website](https://awakeand.online)
 
-A macOS menu bar app that keeps a Mac awake through long uploads and overnight jobs, and shows afterwards when it slept, when an address stopped answering and when data moved. Swift 6 and SwiftUI, no dependencies, no telemetry, MIT.
+## Interests
 
-[Code](https://github.com/koustagh/awake-and-online) · [Website](https://awakeand.online)
+Observability and OpenTelemetry, cloud-native infrastructure, open source, and building software with AI tools without handing over the judgment.
 
-I build it with Claude Code and Codex, and say so in the repository.
+## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/oustakamil/) · [X](https://x.com/uncouus)
